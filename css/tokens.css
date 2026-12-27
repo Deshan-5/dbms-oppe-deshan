@@ -1,0 +1,64 @@
+/* Design tokens & theme variables */
+
+:root {
+  color-scheme: light;
+  --bg: #f6f6f7;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #efeff1;
+  --bg-hover: #e7e7ea;
+  --border: #e1e1e5;
+  --border-strong: #c9c9d0;
+  --text: #141416;
+  --text-secondary: #52525b;
+  --text-muted: #71717a;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-soft: rgba(37, 99, 235, 0.09);
+  --accent-text: #1d4ed8;
+  --ok: #15803d;
+  --ok-soft: #eef9f2;
+  --ok-border: #c5ebd3;
+  --warn: #b45309;
+  --warn-soft: #fef8ec;
+  --warn-border: #f3dfb7;
+  --bad: #be123c;
+  --bad-soft: #fff1f3;
+  --bad-border: #f8cdd6;
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.03);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.08), 0 2px 6px rgba(0, 0, 0, 0.04);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 14px;
+  --font-sans: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0f0f10;
+  --bg-elevated: #171719;
+  --bg-subtle: #1f1f22;
+  --bg-hover: #27272b;
+  --border: #2a2a2f;
+  --border-strong: #3a3a41;
+  --text: #ececef;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --accent: #60a5fa;
+  --accent-hover: #7bb6fc;
+  --accent-soft: rgba(96, 165, 250, 0.13);
+  --accent-text: #8ec2fd;
+  --ok: #4ade80;
+  --ok-soft: rgba(74, 222, 128, 0.11);
+  --ok-border: rgba(74, 222, 128, 0.28);
+  --warn: #facc15;
+  --warn-soft: rgba(250, 204, 21, 0.1);
+  --warn-border: rgba(250, 204, 21, 0.26);
+  --bad: #fb7185;
+  --bad-soft: rgba(251, 113, 133, 0.11);
+  --bad-border: rgba(251, 113, 133, 0.28);
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.38);
+  --shadow-md: 0 12px 36px rgba(0, 0, 0, 0.52);
+}
